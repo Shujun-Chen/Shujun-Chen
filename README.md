@@ -1,102 +1,61 @@
 <!-- GitHub Profile README — Shujun-Chen -->
-<!-- Style: imitate Andrew6rant (ASCII art + neofetch two-column) -->
-<!-- All numbers below are real data fetched from api.github.com on 2026-07-10. -->
-
+<!-- All data real — fetched from api.github.com on 2026-07-10 -->
 
 <div align="center">
 
 ```
 shujun@chen
 -----------
-OS: ............ macOS Sequoia (Darwin 25.5.0) · OpenCode · Hermes · Coze
-Uptime: ......... 7 years, 3 months        (since 2019-04-07, Glasgow→Shanghai)
-Host: ........... chenshujundeMacBook-Pro  (Apple Silicon, T6000)
-Kernel: ......... 合规 × AI 跨界者         (Compliance × AI Polyglot)
-Shell: .......... zsh · Hermes Agent · Claude Code · Coze Agent
+OS: .............. macOS Sequoia (Darwin 25.5.0) · Git · zsh
+Host: ............. Apple Silicon MacBook Pro
+Role: ............. 社区运营 × AI Agent 实践者
+                   (Developer-community ops · hands-on with Agent)
 
-Languages.Programming:  Python · Go · JavaScript · TypeScript · SQL · Rust
-Languages.Markup:       HTML · CSS · Markdown · YAML · JSON · LaTeX
+Languages.Programming:  Python · Bash
+Languages.Markup:       HTML · CSS · Markdown · JSON · YAML
 Languages.Natural:      中文 (Native) · English (专八 · IELTS 7.0)
-                        Deutsch (A2) · 日本語 (入门) · Français (入门)
+                        Deutsch (A2 · 学习中)
 
-Stack.Tools: ............ TDAI 记忆系统 · PaperSpine · Hermes Skills
-                         Dify · n8n · Agent 编排
-Stack.Hardware: ........ HHKB · 双显示器 · 日配键帽
-Domain.Interest: ....... 合规 × AI 治理 · Vibe Coding
-                         跨平台 App · 独立游戏
+Stack.Tools: ........... Hermes Agent · Claude Code · Coze · Whisper
+Stack.Workflow: ........ Multi-Agent · Prompt 链路 · 模型路由 · 知识库
+Domain.Interest: ....... AI Agent · 大模型 · 开发者社区 · 技术内容
 
 Contact
 --------
-Email.Personal: ........ liebencsj@gmail.com
-Email.Alt: ............. heysjchen@qq.com
-Phone: ................. (按需在 cover letter / LinkedIn 公开)
-LinkedIn: .............. chenshujun
-Obsidian.Vault: ........ ~/存储/cloud_sync/Obsidian
+Email: ................. heysjchen@qq.com
+LinkedIn: .............. linkedin.com/in/shujun-chen-6a0758389
 GitHub: ................ Shujun-Chen
-
-GitHub Stats (api.github.com, 2026-07-10)
------------------------------------------
-Repos: ........ 10 public   | Stars: ......... 0
-Following: .... 4           | Followers: ...... 0
-Created: ...... 2019-04-07  | Location: ...... UK temporarily
-Recent events:  22 (last 90d, mostly DoExercise daily commits)
 ```
 
 </div>
 
 ---
 
-### 🌉 Currently
+### 🌉 我在做什么
 
-- 🤖 **Memory**: Open-sourced TDAI → four-layer LLM-extraction memory, integrated with Hermes Agent
-- 📜 **Research**: PaperSpine — full-pipeline academic writing helper (12 modules validated)
-- 🎯 **Career target**: Compliance × AI · MNC IT Coordinator · 国际远程
-- 📍 **Now**: Hi-Zhi Investment · Compliance Specialist · Shanghai
+- 🤖 **多 Agent 工作流**：用 Hermes + Claude Code 搭多 Agent 协同，设计 prompt 链路、工具调用与分层模型路由
+- 📚 **知识库工程**：用 Whisper 把录音转写成可检索知识库，检索从 30 分钟压到 2 分钟
+- ✍️ **技术内容**：写 AI Agent 实操与拆解，发在知乎 / 公众号"AI Agent 实战拆解"
+- 🎯 **职业方向**：AI 智能体方向的开发者社区运营 · 内容 × 社区 × 活动
 
-### ⚙️ Recent Activity
+### 🛠️ 我用的工具
 
-- **2026-07-09**: TDAI L1 extraction switched to M3 (`https://api.minimaxi.com/v1`) — hybrid search now live
-- **2026-07-08**: agentic-stack `pre_tool_call` hook + REVIEW_QUEUE workflow integrated
-- **2026-06-03**: 海外远程求职方向扩展（LinkedIn Profile 编写 + Turing 注册协助）
-
-### 🛠️ Toolchain
-
-| Layer | Stack |
+| 层 | 工具 |
 |---|---|
-| Agent · 规划 | Hermes Agent · MCP · Skills |
-| Agent · 执行 | Claude Code · `claude-agent-sdk` |
-| 模型路由 | mimo-v2.5 (默认) → v2.5-pro (规划/重任务) — 双 key cron 监控 |
-| 记忆层 | TDAI (本机 127.0.0.1:8420) · agentic-stack `~/.agent/` |
-| 知识库 | Obsidian Vault · 百度网盘同步 |
-| 合规域 | 公众号/短视频审核六条硬规则 · 企微话术 · 直播留痕 |
+| Agent | Hermes · Claude Code · Coze |
+| 语音转写 | Whisper |
+| 知识库 | Obsidian · Markdown |
+| 自动化 | Python · Bash · Git |
 
-### 📦 Public Repos (top by recency)
+### ⚙️ 近期在做
 
-| Repo | Lang | Note |
-|---|---|---|
-| `DoExercise` | Java | 每日打卡 (active · cron-driven daily commits) |
-| `travel-search` / `travel-search-cn` | HTML | 早期前端练手 |
-| `Rust-experiments` | Rust | (the only Rust repo) |
-| `academicpages.github.io` | — | Academic 静态页模板 |
-
----
-
-<details>
-<summary>📊 More about me</summary>
-
-- **核心稀缺性**: 慧研智投合规 × AI 治理 × Agent 编排 — 同岗位里同时具备这三块的候选人极少
-- **学习策略**: 遇阻即调，不撞墙绕路（OpenVPN 无 CLI → 改策略；求职受阻 → 转项目社区）
-- **认知风格**: 自反性觉察（一边承认"方向分散"、一边提炼"分层架构师"价值）
-- **价值观**: 事实核查级严格；简历不编造；删除虚构雅思分；毕业论文不入简历
-
-</details>
+- 持续更新 GitHub（每日编程练习 / 时间线记录自动化）
+- 内容方向聚焦：把大模型、Agent 概念写成开发者能用的技术解读
 
 ---
 
 <div align="center">
 
-<sub>📍 来自 Glasgow → Shanghai · 由 Hermes Agent + Claude Code + TDAI 协作驱动</sub>
-
-<sub>本 README 由真实数据生成（`api.github.com/users/Shujun-Chen`，2026-07-10）。所有 stats 不编造。</sub>
+<sub>📍 Glasgow → Shanghai · 社区与内容运营背景，持续实践 AI Agent</sub>
 
 </div>
