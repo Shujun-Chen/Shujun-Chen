@@ -1,8 +1,6 @@
 <!-- GitHub Profile README — Shujun-Chen -->
 <!-- All data real — from resume (2026-08) -->
 
-<div align="center">
-
 ```
 shujun@chen
 -----------
@@ -37,8 +35,6 @@ LinkedIn: .............. linkedin.com/in/shujun-chen-6a0758389
 GitHub: ................ Shujun-Chen
 ```
 
-</div>
-
 ---
 
 ### 🌉 我在做什么
@@ -69,8 +65,4 @@ GitHub: ................ Shujun-Chen
 
 ---
 
-<div align="center">
-
 <sub>📍 Glasgow → Shanghai · 社区与内容运营 × AI Agent 实践者,持续输出技术内容</sub>
-
-</div>
