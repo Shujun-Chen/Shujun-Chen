@@ -7,9 +7,6 @@ shujun-chen
 $ hostname
 ***REDACTED***
 
-$ uptime
-34 years, 6 months, 12 days
-
 $ cat /etc/motd
 ┌─────────────────────────────────────────────────────────────┐
 │  技术内容创作者 × AI 实践者                                   │
@@ -17,24 +14,18 @@ $ cat /etc/motd
 │  知乎 23 篇 · 从 0 搭万人社群 · Whisper+RAG 落地               │
 └─────────────────────────────────────────────────────────────┘
 
-$ neofetch
-                    'c.          shujun@chen 
-                 ,xNMM.          ----------- 
-               .OMMMMo           OS: macOS Sequoia 25.5.0 
-               OMMM0,            Host: Apple Silicon MacBook Pro 
-     .;loddo:' loolloddol;.      Kernel: Darwin 25.5.0 
-   cKMMMMMMMMMMNWMMMMMMMMMM0:    Uptime: 34y 6m 12d 
- .KMMMMMMMMMMMMMMMMMMMMMMMWd.    Shell: zsh 5.9 
- XMMMMMMMMMMMMMMMMMMMMMMMX.      Resolution: 3024x1964 
-;MMMMMMMMMMMMMMMMMMMMMMMM:       DE: Aqua 
-:MMMMMMMMMMMMMMMMMMMMMMMM:       Terminal: iTerm2 
-.MMMMMMMMMMMMMMMMMMMMMMMMX.      CPU: Apple M3 Pro 
- kMMMMMMMMMMMMMMMMMMMMMMMMWd.    GPU: Apple M3 Pro 
- .XMMMMMMMMMMMMMMMMMMMMMMMMMMk   Memory: 18GB 
-  .XMMMMMMMMMMMMMMMMMMMMMMMMK.   
-   kMMMMMMMMMMMMMMMMMMMMMMd      
-    ;KMMMMMMMWXXWMMMMMMMk.       
-      .cooc,.    .,coo:.         
+$ system_profiler SPHardwareDataType | head -8
+Hardware:
+    Model Name: MacBook Pro
+    Model Identifier: MacBookPro18,2
+    Chip: Apple M1 Max
+    Total Number of Cores: 10 (8 performance and 2 efficiency)
+    Memory: 32 GB
+
+$ sw_vers
+ProductName:    macOS
+ProductVersion: 15.5.0
+BuildVersion:   24F74
 
 $ ls -la ~/writing/
 total 23
